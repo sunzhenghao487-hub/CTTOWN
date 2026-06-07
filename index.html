@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CTTOWN.STUDIO 节点使用教程，根据 Windows、Mac、Android、iPhone 或 iPad 设备快速完成客户端配置。" />
+  <meta name="keywords" content="CTTOWN.STUDIO, 节点使用教程, Clash Verge, V2RayNG, Shadowrocket, 订阅链接" />
+  <meta name="author" content="CTTOWN.STUDIO" />
+  <meta property="og:title" content="CTTOWN.STUDIO 节点使用教程" />
+  <meta property="og:description" content="根据您的设备选择对应教程，快速完成配置。" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#2563EB" />
+  <title>CTTOWN.STUDIO 节点使用教程</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2563EB'
+          },
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 18px 60px rgba(15, 23, 42, 0.08)',
+            glow: '0 18px 36px rgba(37, 99, 235, 0.28)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 18% 16%, rgba(37, 99, 235, 0.10), transparent 28%),
+        radial-gradient(circle at 84% 8%, rgba(148, 163, 184, 0.16), transparent 30%),
+        linear-gradient(180deg, #ffffff 0%, #f8fbff 52%, #ffffff 100%);
+      color: #0f172a;
+    }
+
+    .page-fade {
+      animation: pageFade 760ms ease-out both;
+    }
+
+    .content-fade {
+      animation: contentFade 420ms ease-out both;
+    }
+
+    .device-card {
+      transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease, background 240ms ease;
+    }
+
+    .device-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 70px rgba(15, 23, 42, 0.10);
+      border-color: rgba(37, 99, 235, 0.45);
+    }
+
+    .device-card.active {
+      border-color: #2563EB;
+      box-shadow: 0 22px 70px rgba(37, 99, 235, 0.16);
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    }
+
+    .download-button {
+      transition: transform 220ms ease, box-shadow 220ms ease, filter 220ms ease;
+    }
+
+    .download-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px rgba(37, 99, 235, 0.28);
+      filter: saturate(1.08);
+    }
+
+    .glass-line {
+      background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.26), transparent);
+    }
+
+    @keyframes pageFade {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes contentFade {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased">
+  <main class="page-fade mx-auto flex min-h-screen w-full max-w-7xl flex-col px-5 py-10 sm:px-8 lg:px-10">
+    <section class="mx-auto w-full max-w-4xl pt-6 text-center sm:pt-10">
+      <p class="text-base font-extrabold uppercase tracking-[0.16em] text-brand sm:text-xl">CTTOWN.STUDIO</p>
+      <h1 class="mt-5 text-4xl font-black tracking-normal text-slate-950 sm:text-5xl lg:text-6xl">节点使用教程</h1>
+      <p class="mx-auto mt-5 max-w-2xl text-base font-medium leading-8 text-slate-500 sm:text-xl">根据您的设备选择对应教程，快速完成配置。</p>
+    </section>
+
+    <section class="mt-12 w-full sm:mt-16">
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <button type="button" class="device-card active group flex min-h-48 flex-col items-center justify-center rounded-3xl border border-brand bg-white p-8 text-center shadow-soft outline-none" data-device="windows" aria-pressed="true">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-brand">
+            <svg aria-hidden="true" class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.2 10.4 4v7.1H3V5.2Zm0 6.9h7.4V20L3 18.8v-6.7Zm8.4-8.3L21 2.3v8.8h-9.6V3.8Zm0 8.3H21v8.8l-9.6-1.5v-7.3Z"/></svg>
+          </span>
+          <span class="mt-6 text-2xl font-extrabold text-slate-950">Windows</span>
+          <span class="mt-3 text-sm font-medium text-slate-500">Clash Verge</span>
+        </button>
+
+        <button type="button" class="device-card group flex min-h-48 flex-col items-center justify-center rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-soft outline-none" data-device="mac" aria-pressed="false">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-brand">
+            <svg aria-hidden="true" class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 13.1c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.3.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8s2 .8 3.4.8c1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1-.1-2.7-1.1-2.7-3.9ZM15 5.4c.7-.9 1.2-2.1 1.1-3.4-1.1.1-2.3.7-3.1 1.6-.7.8-1.3 2.1-1.1 3.3 1.1.1 2.4-.6 3.1-1.5Z"/></svg>
+          </span>
+          <span class="mt-6 text-2xl font-extrabold text-slate-950">Mac</span>
+          <span class="mt-3 text-sm font-medium text-slate-500">Clash Verge</span>
+        </button>
+
+        <button type="button" class="device-card group flex min-h-48 flex-col items-center justify-center rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-soft outline-none" data-device="android" aria-pressed="false">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-brand">
+            <svg aria-hidden="true" class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9H6.4v8.7c0 .8.7 1.5 1.5 1.5h.9V22c0 .6.5 1 1 1s1-.4 1-1v-2.8h2.4V22c0 .6.5 1 1 1s1-.4 1-1v-2.8h.9c.8 0 1.5-.7 1.5-1.5V9Zm2.3 0c-.6 0-1 .4-1 1v6.2c0 .6.4 1 1 1s1-.4 1-1V10c0-.6-.4-1-1-1ZM4.1 9c-.6 0-1 .4-1 1v6.2c0 .6.4 1 1 1s1-.4 1-1V10c0-.6-.4-1-1-1Zm12.2-5.3 1.1-1.9c.1-.2 0-.5-.2-.6-.2-.1-.5 0-.6.2l-1.2 2c-1-.4-2-.6-3.2-.6s-2.2.2-3.2.6L7.8 1.4c-.1-.2-.4-.3-.6-.2-.2.1-.3.4-.2.6l1.1 1.9C6.4 4.7 5.3 6.3 5.1 8h13.8c-.2-1.7-1.3-3.3-2.6-4.3ZM9.1 6.4c-.4 0-.7-.3-.7-.7s.3-.7.7-.7.7.3.7.7-.3.7-.7.7Zm5.8 0c-.4 0-.7-.3-.7-.7s.3-.7.7-.7.7.3.7.7-.3.7-.7.7Z"/></svg>
+          </span>
+          <span class="mt-6 text-2xl font-extrabold text-slate-950">Android</span>
+          <span class="mt-3 text-sm font-medium text-slate-500">V2RayNG</span>
+        </button>
+
+        <button type="button" class="device-card group flex min-h-48 flex-col items-center justify-center rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-soft outline-none" data-device="ios" aria-pressed="false">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-brand">
+            <svg aria-hidden="true" class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 2h-9A2.5 2.5 0 0 0 5 4.5v15A2.5 2.5 0 0 0 7.5 22h9a2.5 2.5 0 0 0 2.5-2.5v-15A2.5 2.5 0 0 0 16.5 2ZM12 20.2a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2Zm5-4.2H7V5h10v11Z"/></svg>
+          </span>
+          <span class="mt-6 text-2xl font-extrabold text-slate-950">iPhone / iPad</span>
+          <span class="mt-3 text-sm font-medium text-slate-500">Shadowrocket</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="mt-8 grid gap-6 lg:mt-10 lg:grid-cols-[1.05fr_0.95fr]">
+      <article class="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-soft">
+        <div class="glass-line h-px w-full"></div>
+        <div id="tutorialPanel" class="content-fade p-6 sm:p-8 lg:p-10">
+          <div class="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
+            <div>
+              <p class="text-sm font-bold uppercase tracking-[0.14em] text-brand">客户端</p>
+              <h2 id="deviceTitle" class="mt-3 text-3xl font-black text-slate-950 sm:text-4xl">Windows</h2>
+              <p id="clientName" class="mt-3 text-lg font-semibold text-slate-600">Clash Verge</p>
+            </div>
+            <a id="downloadLink" href="https://pan.quark.cn/s/0de9016b11d3" target="_blank" rel="noopener noreferrer" class="download-button inline-flex h-12 items-center justify-center rounded-2xl bg-gradient-to-r from-blue-600 to-blue-500 px-6 text-base font-bold text-white shadow-glow">
+              下载 Clash Verge
+            </a>
+          </div>
+
+          <div id="iosNote" class="mt-8 hidden rounded-2xl border border-blue-100 bg-blue-50 px-5 py-4 text-base font-medium leading-7 text-slate-600">
+            Shadowrocket 为 App Store 付费应用。
+          </div>
+
+          <div class="mt-9">
+            <h3 class="text-xl font-extrabold text-slate-950">配置步骤</h3>
+            <ol id="deviceSteps" class="mt-5 space-y-4"></ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="rounded-3xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8 lg:p-10">
+        <p class="text-sm font-bold uppercase tracking-[0.14em] text-brand">统一教程说明</p>
+        <h2 class="mt-3 text-3xl font-black text-slate-950">导入订阅链接</h2>
+        <p class="mt-4 text-base font-medium leading-8 text-slate-500">您购买后将获得专属订阅链接。</p>
+        <ol class="mt-7 space-y-4">
+          <li class="flex gap-4">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-sm font-extrabold text-brand">1</span>
+            <span class="pt-1 font-medium text-slate-600">复制收到的订阅链接</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-sm font-extrabold text-brand">2</span>
+            <span class="pt-1 font-medium text-slate-600">打开客户端</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-sm font-extrabold text-brand">3</span>
+            <span class="pt-1 font-medium text-slate-600">找到订阅或配置文件</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-sm font-extrabold text-brand">4</span>
+            <span class="pt-1 font-medium text-slate-600">新增订阅</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-sm font-extrabold text-brand">5</span>
+            <span class="pt-1 font-medium text-slate-600">粘贴订阅链接</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-sm font-extrabold text-brand">6</span>
+            <span class="pt-1 font-medium text-slate-600">更新订阅</span>
+          </li>
+        </ol>
+      </article>
+    </section>
+
+    <footer class="mt-auto py-12 text-center text-sm font-semibold text-slate-400">
+      © <span id="year"></span> CTTOWN.STUDIO
+    </footer>
+  </main>
+
+  <script>
+    const tutorials = {
+      windows: {
+        title: 'Windows',
+        client: 'Clash Verge',
+        button: '下载 Clash Verge',
+        url: 'https://pan.quark.cn/s/0de9016b11d3',
+        note: '',
+        steps: ['下载 Clash Verge', '安装客户端', '导入订阅链接', '开启代理']
+      },
+      mac: {
+        title: 'Mac',
+        client: 'Clash Verge',
+        button: '下载 Clash Verge',
+        url: 'https://pan.quark.cn/s/0de9016b11d3',
+        note: '',
+        steps: ['下载 Clash Verge', '安装客户端', '导入订阅链接', '开启代理']
+      },
+      android: {
+        title: 'Android',
+        client: 'V2RayNG',
+        button: '下载 V2RayNG',
+        url: 'https://pan.quark.cn/s/0de9016b11d3',
+        note: '',
+        steps: ['下载 V2RayNG', '安装客户端', '导入订阅链接', '开启代理']
+      },
+      ios: {
+        title: 'iPhone / iPad',
+        client: 'Shadowrocket',
+        button: '',
+        url: '',
+        note: 'Shadowrocket 为 App Store 付费应用。',
+        steps: ['安装 Shadowrocket', '导入订阅链接', '选择节点', '开启代理']
+      }
+    };
+
+    const cards = document.querySelectorAll('[data-device]');
+    const panel = document.getElementById('tutorialPanel');
+    const deviceTitle = document.getElementById('deviceTitle');
+    const clientName = document.getElementById('clientName');
+    const downloadLink = document.getElementById('downloadLink');
+    const deviceSteps = document.getElementById('deviceSteps');
+    const iosNote = document.getElementById('iosNote');
+
+    function renderSteps(steps) {
+      deviceSteps.innerHTML = steps.map((step, index) => `
+        <li class="flex gap-4">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-sm font-extrabold text-brand">${index + 1}</span>
+          <span class="pt-1 font-medium text-slate-600">${step}</span>
+        </li>
+      `).join('');
+    }
+
+    function setActiveDevice(device) {
+      const data = tutorials[device];
+
+      cards.forEach((card) => {
+        const isActive = card.dataset.device === device;
+        card.classList.toggle('active', isActive);
+        card.classList.toggle('border-brand', isActive);
+        card.classList.toggle('border-slate-200', !isActive);
+        card.setAttribute('aria-pressed', String(isActive));
+      });
+
+      panel.classList.remove('content-fade');
+      void panel.offsetWidth;
+      panel.classList.add('content-fade');
+
+      deviceTitle.textContent = data.title;
+      clientName.textContent = data.client;
+      iosNote.classList.toggle('hidden', !data.note);
+      iosNote.textContent = data.note;
+
+      if (data.url) {
+        downloadLink.textContent = data.button;
+        downloadLink.href = data.url;
+        downloadLink.classList.remove('hidden');
+      } else {
+        downloadLink.classList.add('hidden');
+      }
+
+      renderSteps(data.steps);
+    }
+
+    cards.forEach((card) => {
+      card.addEventListener('click', () => setActiveDevice(card.dataset.device));
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderSteps(tutorials.windows.steps);
+  </script>
+</body>
+</html>
